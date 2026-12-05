@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "RoboQuest",
+    "slug": "roboquest",
+    "scheme": "roboquest",
+    "primaryColor": "#0C1A24",
+    "android": {
+      "package": "com.getroboticskit.roboquest"
+    },
+    "ios": {
+      "bundleIdentifier": "com.getroboticskit.roboquest"
+    }
+  }
+}
